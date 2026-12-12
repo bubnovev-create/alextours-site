@@ -3,13 +3,6 @@ Disallow: /tilda/form*
 Disallow: /tilda/rec*
 Disallow: /tilda/click*
 Disallow: /tilda/scroll*
-Disallow: /tilda/popup*
-Disallow: /tilda/cart*
-Disallow: /tilda/product*
-Disallow: /tilda/event*
-Disallow: /*_escaped_fragment_*
-Disallow:
-
-
-Sitemap: http://alextours.work/sitemap.xml
-Host: alextours.work
+Disallow: /tilda/payment*
+Disallow: /tilda/visit*
+Sitemap: https://alextours.work/sitemap.xml
