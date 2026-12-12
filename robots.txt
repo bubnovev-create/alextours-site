@@ -1,8 +1,4 @@
 User-Agent: *
-Disallow: /tilda/form*
-Disallow: /tilda/rec*
-Disallow: /tilda/click*
-Disallow: /tilda/scroll*
-Disallow: /tilda/payment*
-Disallow: /tilda/visit*
+Disallow:
+
 Sitemap: https://alextours.work/sitemap.xml
