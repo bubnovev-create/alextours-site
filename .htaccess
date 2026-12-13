@@ -31,7 +31,7 @@ RewriteRule ^page57714957\.html$ /ukr [R=301,L]
 RewriteRule ^ukr/$ /ukr [R=301,L]
 
 # Pretty URLs (internal rewrite)
-RewriteRule ^ukr$ page57714957.html [NC,END]
+RewriteRule ^ukr$ page57714957.html [NC,L]
 
 # Security headers
 <IfModule mod_headers.c>
