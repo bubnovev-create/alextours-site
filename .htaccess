@@ -5,6 +5,9 @@ DirectoryIndex page57665661.html
 
 RewriteEngine On
 
+# /ukr may exist as a directory on the server; keep it URL-shaped, not folder-shaped
+DirectorySlash Off
+
 # Force HTTPS
 RewriteCond %{HTTPS} !=on
 RewriteRule ^(.*)$ https://alextours.work/$1 [R=301,L]
@@ -22,7 +25,7 @@ RewriteRule ^ru/?$ / [R=301,L]
 RewriteRule ^page57665661\.html$ / [R=301,L]
 RewriteRule ^page57714957\.html$ /ukr [R=301,L]
 RewriteRule ^index\.html$ / [R=301,L]
-RewriteRule ^ukr/$ /ukr [R=301,L]
+RewriteRule ^ukr/$ page57714957.html [L]
 
 # Pretty URLs (internal rewrite)
 RewriteRule ^ukr$ page57714957.html [NC,L]
