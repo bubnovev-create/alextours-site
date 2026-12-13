@@ -16,11 +16,16 @@ RewriteRule ^(.*)$ https://alextours.work/$1 [R=301,L]
 RewriteCond %{REQUEST_FILENAME} /robots.txt
 RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
 RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
-RewriteRule ^ru$ page57665661.html [NC]
-RewriteRule ^ru/$ page57665661.html [NC]
 
-RewriteRule ^ukr$ page57714957.html [NC]
-RewriteRule ^ukr/$ page57714957.html [NC]
+# Canonical URLs (301 to single form)
+RewriteRule ^ru/?$ / [R=301,L]
+RewriteRule ^page57665661\.html$ / [R=301,L]
+RewriteRule ^page57714957\.html$ /ukr [R=301,L]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^ukr/$ /ukr [R=301,L]
+
+# Pretty URLs (internal rewrite)
+RewriteRule ^ukr$ page57714957.html [NC,L]
 
 # Security headers
 <IfModule mod_headers.c>
